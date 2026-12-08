@@ -19,7 +19,9 @@
  under the License.
  */
 
-#include "APPPrinterUnit.h"
+#import <Foundation/Foundation.h>
+#import <UIKit/UIKit.h>
+#import "APPPrinterUnit.h"
 
 @implementation APPPrinterUnit
 

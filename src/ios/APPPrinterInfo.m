@@ -19,7 +19,10 @@
  under the License.
  */
 
-#include "APPPrinterInfo.h"
+#import <Foundation/Foundation.h>
+#import <UIKit/UIKit.h>
+
+#import "APPPrinterInfo.h"
 
 #import <objc/message.h>
 

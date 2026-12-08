@@ -19,10 +19,13 @@
  under the License.
  */
 
-#include "APPPrinterLayout.h"
-#include "APPPrinterRenderer.h"
-#include "APPPrinterFont.h"
-#include "APPPrinterUnit.h"
+#import <Foundation/Foundation.h>
+#import <UIKit/UIKit.h>
+
+#import "APPPrinterLayout.h"
+#import "APPPrinterRenderer.h"
+#import "APPPrinterFont.h"
+#import "APPPrinterUnit.h"
 
 @interface APPPrinterRenderer ()
 

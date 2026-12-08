@@ -19,7 +19,9 @@
  under the License.
  */
 
-#include "APPPrinterItem.h"
+#import <Foundation/Foundation.h>
+#import <UIKit/UIKit.h>
+#import "APPPrinterItem.h"
 
 @implementation APPPrinterItem
 

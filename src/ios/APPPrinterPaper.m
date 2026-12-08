@@ -19,8 +19,11 @@
  under the License.
  */
 
-#include "APPPrinterPaper.h"
-#include "APPPrinterUnit.h"
+#import <Foundation/Foundation.h>
+#import <UIKit/UIKit.h>
+
+#import "APPPrinterPaper.h"
+#import "APPPrinterUnit.h"
 
 @implementation APPPrinterPaper
 

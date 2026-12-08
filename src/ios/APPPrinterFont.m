@@ -20,7 +20,10 @@
  under the License.
  */
 
-#include "APPPrinterFont.h"
+#import <Foundation/Foundation.h>
+#import <UIKit/UIKit.h>
+
+#import "APPPrinterFont.h"
 
 @interface APPPrinterFont ()
 

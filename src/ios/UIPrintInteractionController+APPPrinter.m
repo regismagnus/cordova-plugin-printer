@@ -19,10 +19,13 @@
  under the License.
  */
 
-#include "APPPrinterInfo.h"
-#include "UIPrintInteractionController+APPPrinter.h"
+#import <Foundation/Foundation.h>
+#import <UIKit/UIKit.h>
 
-#include <objc/runtime.h>
+#import "APPPrinterInfo.h"
+#import "UIPrintInteractionController+APPPrinter.h"
+
+#import <objc/runtime.h>
 
 @implementation UIPrintInteractionController (APPPrinter)
 
